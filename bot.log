@@ -25040,3 +25040,45 @@ Traceback (most recent call last):
   File "/livescores/bot.py", line 2, in <module>
     from discord import app_commands
 ImportError: cannot import name 'app_commands' from 'discord' (/livescores/discord.py)
+Traceback (most recent call last):
+  File "/livescores/main.py", line 1, in <module>
+    from bot import *
+  File "/livescores/bot.py", line 2, in <module>
+    from discord import app_commands
+ImportError: cannot import name 'app_commands' from 'discord' (/livescores/discord.py)
+Traceback (most recent call last):
+  File "/livescores/main.py", line 1, in <module>
+    from bot import *
+  File "/livescores/bot.py", line 2, in <module>
+    from discord import app_commands
+ImportError: cannot import name 'app_commands' from 'discord' (/livescores/discord.py)
+Traceback (most recent call last):
+  File "/livescores/main.py", line 1, in <module>
+    from bot import *
+  File "/livescores/bot.py", line 2, in <module>
+    from discord import app_commands
+ImportError: cannot import name 'app_commands' from 'discord' (/livescores/discord.py)
+Traceback (most recent call last):
+  File "/livescores/main.py", line 1, in <module>
+    from bot import *
+  File "/livescores/bot.py", line 2, in <module>
+    from discord import app_commands
+ImportError: cannot import name 'app_commands' from 'discord' (/livescores/discord.py)
+Traceback (most recent call last):
+  File "/livescores/main.py", line 1, in <module>
+    from bot import *
+  File "/livescores/bot.py", line 2, in <module>
+    from discord import app_commands
+ImportError: cannot import name 'app_commands' from 'discord' (/livescores/discord.py)
+Traceback (most recent call last):
+  File "/livescores/main.py", line 1, in <module>
+    from bot import *
+  File "/livescores/bot.py", line 2, in <module>
+    from discord import app_commands
+ImportError: cannot import name 'app_commands' from 'discord' (/livescores/discord.py)
+Traceback (most recent call last):
+  File "/livescores/main.py", line 1, in <module>
+    from bot import *
+  File "/livescores/bot.py", line 2, in <module>
+    from discord import app_commands
+ImportError: cannot import name 'app_commands' from 'discord' (/livescores/discord.py)
