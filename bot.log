@@ -24854,3 +24854,15 @@ aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gatewa
 [2026-12-09 19:20:06] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session d682ac3aff61da5dd70c990f775de6bb.
 [2026-12-09 20:42:22] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session d682ac3aff61da5dd70c990f775de6bb.
 [2026-12-09 23:01:22] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session d682ac3aff61da5dd70c990f775de6bb.
+Traceback (most recent call last):
+  File "/livescores/main.py", line 1, in <module>
+    from bot import *
+  File "/livescores/bot.py", line 2, in <module>
+    from discord import app_commands
+ImportError: cannot import name 'app_commands' from 'discord' (/livescores/discord.py)
+Traceback (most recent call last):
+  File "/livescores/main.py", line 1, in <module>
+    from bot import *
+  File "/livescores/bot.py", line 2, in <module>
+    from discord import app_commands
+ImportError: cannot import name 'app_commands' from 'discord' (/livescores/discord.py)
