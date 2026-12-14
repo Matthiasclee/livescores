@@ -26008,3 +26008,13 @@ ImportError: cannot import name 'app_commands' from 'discord' (/livescores/disco
 [2026-12-12 22:52:15] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session f1c5a11d9310b42415e93ade76a78dac.
 [2026-12-13 00:57:11] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session f1c5a11d9310b42415e93ade76a78dac.
 [2026-12-13 02:04:48] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session f1c5a11d9310b42415e93ade76a78dac.
+[2026-12-13 03:55:47] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session f1c5a11d9310b42415e93ade76a78dac.
+[2026-12-13 07:00:08] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session f1c5a11d9310b42415e93ade76a78dac.
+[2026-12-13 10:07:40] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session f1c5a11d9310b42415e93ade76a78dac.
+[2026-12-13 14:00:06] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session f1c5a11d9310b42415e93ade76a78dac.
+[2026-12-13 16:32:40] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session f1c5a11d9310b42415e93ade76a78dac.
+[2026-12-13 19:29:34] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session f1c5a11d9310b42415e93ade76a78dac.
+[2026-12-13 20:59:10] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session f1c5a11d9310b42415e93ade76a78dac.
+[2026-12-13 23:32:00] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session f1c5a11d9310b42415e93ade76a78dac.
+[2026-12-13 23:59:27] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session f1c5a11d9310b42415e93ade76a78dac.
+[2026-12-14 01:49:17] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session f1c5a11d9310b42415e93ade76a78dac.
