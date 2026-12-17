@@ -36819,3 +36819,18 @@ Traceback (most recent call last):
 aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-d.discord.gg:443 ssl:default [Name or service not known]
 [2026-12-16 02:01:00] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
 [2026-12-16 02:01:06] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 10732a146f66e35995cb3888435dfffd).
+[2026-12-16 05:18:17] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 10732a146f66e35995cb3888435dfffd.
+[2026-12-16 06:06:56] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 10732a146f66e35995cb3888435dfffd.
+[2026-12-16 06:46:11] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 10732a146f66e35995cb3888435dfffd.
+[2026-12-16 09:28:01] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 10732a146f66e35995cb3888435dfffd.
+[2026-12-16 10:03:51] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 10732a146f66e35995cb3888435dfffd.
+[2026-12-16 10:22:30] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 10732a146f66e35995cb3888435dfffd.
+[2026-12-16 10:42:18] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 10732a146f66e35995cb3888435dfffd.
+[2026-12-16 13:15:48] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 10732a146f66e35995cb3888435dfffd.
+[2026-12-16 15:23:59] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 10732a146f66e35995cb3888435dfffd.
+[2026-12-16 17:09:43] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 10732a146f66e35995cb3888435dfffd.
+[2026-12-16 17:49:11] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 10732a146f66e35995cb3888435dfffd.
+[2026-12-16 20:41:43] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 10732a146f66e35995cb3888435dfffd.
+[2026-12-16 21:51:56] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 10732a146f66e35995cb3888435dfffd.
+[2026-12-16 23:58:23] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 10732a146f66e35995cb3888435dfffd.
+[2026-12-17 01:41:55] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 10732a146f66e35995cb3888435dfffd.
