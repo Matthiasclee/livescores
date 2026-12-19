@@ -36862,3 +36862,8 @@ aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gatewa
 [2026-12-18 18:12:40] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 10732a146f66e35995cb3888435dfffd.
 [2026-12-18 20:01:07] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 10732a146f66e35995cb3888435dfffd.
 [2026-12-18 21:00:37] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 10732a146f66e35995cb3888435dfffd.
+[2026-12-18 22:17:48] [WARNING ] discord.ext.commands.bot: Privileged message content intent is missing, commands may not work as expected.
+[2026-12-18 22:17:48] [INFO    ] discord.client: logging in using static token
+[2026-12-18 22:17:49] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: d8879988d69571d9c5af759cfeb7442d).
+[2026-12-18 22:50:09] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session d8879988d69571d9c5af759cfeb7442d.
+[2026-12-19 00:58:48] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session d8879988d69571d9c5af759cfeb7442d.
