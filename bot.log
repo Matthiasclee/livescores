@@ -36890,3 +36890,92 @@ aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gatewa
 [2026-12-20 21:58:49] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session d8879988d69571d9c5af759cfeb7442d.
 [2026-12-20 22:15:22] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session d8879988d69571d9c5af759cfeb7442d.
 [2026-12-21 01:18:39] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session d8879988d69571d9c5af759cfeb7442d.
+[2026-12-21 04:36:28] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session d8879988d69571d9c5af759cfeb7442d.
+[2026-12-21 07:31:00] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session d8879988d69571d9c5af759cfeb7442d.
+[2026-12-21 08:59:53] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session d8879988d69571d9c5af759cfeb7442d.
+[2026-12-21 09:32:05] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session d8879988d69571d9c5af759cfeb7442d.
+[2026-12-21 10:20:47] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session d8879988d69571d9c5af759cfeb7442d.
+[2026-12-21 13:37:10] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session d8879988d69571d9c5af759cfeb7442d.
+[2026-12-21 15:24:20] [ERROR   ] discord.client: Attempting a reconnect in 0.74s
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+  File "/usr/lib/python3.10/asyncio/tasks.py", line 445, in wait_for
+    return fut.result()
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 1266, in _ws_connect
+    raise WSServerHandshakeError(
+aiohttp.client_exceptions.WSServerHandshakeError: 503, message='Invalid response status', url='wss://gateway-us-east1-c.discord.gg/?v=10&encoding=json&compress=zlib-stream'
+[2026-12-21 15:24:21] [ERROR   ] discord.client: Attempting a reconnect in 1.82s
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+  File "/usr/lib/python3.10/asyncio/tasks.py", line 445, in wait_for
+    return fut.result()
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 1266, in _ws_connect
+    raise WSServerHandshakeError(
+aiohttp.client_exceptions.WSServerHandshakeError: 503, message='Invalid response status', url='wss://gateway-us-east1-c.discord.gg/?v=10&encoding=json&compress=zlib-stream'
+[2026-12-21 15:24:23] [ERROR   ] discord.client: Attempting a reconnect in 0.07s
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+  File "/usr/lib/python3.10/asyncio/tasks.py", line 445, in wait_for
+    return fut.result()
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 1266, in _ws_connect
+    raise WSServerHandshakeError(
+aiohttp.client_exceptions.WSServerHandshakeError: 503, message='Invalid response status', url='wss://gateway-us-east1-c.discord.gg/?v=10&encoding=json&compress=zlib-stream'
+[2026-12-21 15:24:23] [ERROR   ] discord.client: Attempting a reconnect in 8.05s
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+  File "/usr/lib/python3.10/asyncio/tasks.py", line 445, in wait_for
+    return fut.result()
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 1266, in _ws_connect
+    raise WSServerHandshakeError(
+aiohttp.client_exceptions.WSServerHandshakeError: 503, message='Invalid response status', url='wss://gateway-us-east1-c.discord.gg/?v=10&encoding=json&compress=zlib-stream'
+[2026-12-21 15:24:31] [ERROR   ] discord.client: Attempting a reconnect in 7.45s
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+  File "/usr/lib/python3.10/asyncio/tasks.py", line 445, in wait_for
+    return fut.result()
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 1266, in _ws_connect
+    raise WSServerHandshakeError(
+aiohttp.client_exceptions.WSServerHandshakeError: 503, message='Invalid response status', url='wss://gateway-us-east1-c.discord.gg/?v=10&encoding=json&compress=zlib-stream'
+[2026-12-21 15:24:39] [ERROR   ] discord.client: Attempting a reconnect in 5.05s
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+  File "/usr/lib/python3.10/asyncio/tasks.py", line 445, in wait_for
+    return fut.result()
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 1266, in _ws_connect
+    raise WSServerHandshakeError(
+aiohttp.client_exceptions.WSServerHandshakeError: 503, message='Invalid response status', url='wss://gateway-us-east1-c.discord.gg/?v=10&encoding=json&compress=zlib-stream'
+[2026-12-21 15:24:44] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session d8879988d69571d9c5af759cfeb7442d.
+[2026-12-21 17:12:26] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session d8879988d69571d9c5af759cfeb7442d.
+[2026-12-21 18:25:21] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session d8879988d69571d9c5af759cfeb7442d.
+[2026-12-21 20:36:53] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session d8879988d69571d9c5af759cfeb7442d.
+[2026-12-21 20:58:31] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session d8879988d69571d9c5af759cfeb7442d.
