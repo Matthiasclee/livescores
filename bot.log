@@ -36984,3 +36984,9 @@ aiohttp.client_exceptions.WSServerHandshakeError: 503, message='Invalid response
 [2026-12-21 21:06:11] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: dff7e3cf0912dfc9c500a31b09480b93).
 [2026-12-21 22:48:15] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session dff7e3cf0912dfc9c500a31b09480b93.
 [2026-12-22 00:23:42] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session dff7e3cf0912dfc9c500a31b09480b93.
+[2026-12-22 03:46:38] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session dff7e3cf0912dfc9c500a31b09480b93.
+[2026-12-22 04:36:38] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session dff7e3cf0912dfc9c500a31b09480b93.
+[2026-12-22 07:36:16] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session dff7e3cf0912dfc9c500a31b09480b93.
+[2026-12-22 17:35:18] [WARNING ] discord.ext.commands.bot: Privileged message content intent is missing, commands may not work as expected.
+[2026-12-22 17:35:18] [INFO    ] discord.client: logging in using static token
+[2026-12-22 17:35:19] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 1164d966fd3fdfff6fb59fc69168b5fc).
