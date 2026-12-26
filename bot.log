@@ -37020,3 +37020,399 @@ aiohttp.client_exceptions.WSServerHandshakeError: 503, message='Invalid response
 [2026-12-25 00:27:38] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 1164d966fd3fdfff6fb59fc69168b5fc.
 [2026-12-25 01:27:50] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 1164d966fd3fdfff6fb59fc69168b5fc.
 [2026-12-25 02:37:54] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 1164d966fd3fdfff6fb59fc69168b5fc.
+[2026-12-25 04:14:20] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 1164d966fd3fdfff6fb59fc69168b5fc.
+[2026-12-25 05:51:25] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 1164d966fd3fdfff6fb59fc69168b5fc.
+[2026-12-25 09:39:55] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 1164d966fd3fdfff6fb59fc69168b5fc.
+[2026-12-25 13:06:06] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 1164d966fd3fdfff6fb59fc69168b5fc.
+[2026-12-25 14:34:13] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 1164d966fd3fdfff6fb59fc69168b5fc.
+[2026-12-25 18:12:01] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 1164d966fd3fdfff6fb59fc69168b5fc.
+[2026-12-25 19:17:39] [ERROR   ] discord.client: Attempting a reconnect in 0.27s
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1571, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1181, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1212, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/resolver.py", line 47, in resolve
+    infos = await self._loop.getaddrinfo(
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 863, in getaddrinfo
+    return await self.run_in_executor(
+  File "/usr/lib/python3.10/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/usr/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno -2] Name or service not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+  File "/usr/lib/python3.10/asyncio/tasks.py", line 445, in wait_for
+    return fut.result()
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 1249, in _ws_connect
+    resp = await self.request(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 858, in _request
+    resp = await handler(req)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 812, in _connect_and_send_request
+    conn = await self._connector.connect(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 657, in connect
+    proto = await self._create_connection(req, traces, timeout)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1242, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1577, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-d.discord.gg:443 ssl:default [Name or service not known]
+[2026-12-25 19:17:39] [ERROR   ] discord.client: Attempting a reconnect in 3.85s
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1571, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1181, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1212, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/resolver.py", line 47, in resolve
+    infos = await self._loop.getaddrinfo(
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 863, in getaddrinfo
+    return await self.run_in_executor(
+  File "/usr/lib/python3.10/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/usr/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno -2] Name or service not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+  File "/usr/lib/python3.10/asyncio/tasks.py", line 445, in wait_for
+    return fut.result()
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 1249, in _ws_connect
+    resp = await self.request(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 858, in _request
+    resp = await handler(req)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 812, in _connect_and_send_request
+    conn = await self._connector.connect(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 657, in connect
+    proto = await self._create_connection(req, traces, timeout)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1242, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1577, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-d.discord.gg:443 ssl:default [Name or service not known]
+[2026-12-25 19:17:43] [ERROR   ] discord.client: Attempting a reconnect in 3.13s
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1571, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1181, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1212, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/resolver.py", line 47, in resolve
+    infos = await self._loop.getaddrinfo(
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 863, in getaddrinfo
+    return await self.run_in_executor(
+  File "/usr/lib/python3.10/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/usr/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno -2] Name or service not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+  File "/usr/lib/python3.10/asyncio/tasks.py", line 445, in wait_for
+    return fut.result()
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 1249, in _ws_connect
+    resp = await self.request(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 858, in _request
+    resp = await handler(req)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 812, in _connect_and_send_request
+    conn = await self._connector.connect(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 657, in connect
+    proto = await self._create_connection(req, traces, timeout)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1242, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1577, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-d.discord.gg:443 ssl:default [Name or service not known]
+[2026-12-25 19:17:46] [ERROR   ] discord.client: Attempting a reconnect in 4.61s
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1571, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1181, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1212, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/resolver.py", line 47, in resolve
+    infos = await self._loop.getaddrinfo(
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 863, in getaddrinfo
+    return await self.run_in_executor(
+  File "/usr/lib/python3.10/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/usr/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno -2] Name or service not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+  File "/usr/lib/python3.10/asyncio/tasks.py", line 445, in wait_for
+    return fut.result()
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 1249, in _ws_connect
+    resp = await self.request(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 858, in _request
+    resp = await handler(req)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 812, in _connect_and_send_request
+    conn = await self._connector.connect(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 657, in connect
+    proto = await self._create_connection(req, traces, timeout)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1242, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1577, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-d.discord.gg:443 ssl:default [Name or service not known]
+[2026-12-25 19:17:51] [ERROR   ] discord.client: Attempting a reconnect in 26.16s
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1571, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1181, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1212, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/resolver.py", line 47, in resolve
+    infos = await self._loop.getaddrinfo(
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 863, in getaddrinfo
+    return await self.run_in_executor(
+  File "/usr/lib/python3.10/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/usr/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno -2] Name or service not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+  File "/usr/lib/python3.10/asyncio/tasks.py", line 445, in wait_for
+    return fut.result()
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 1249, in _ws_connect
+    resp = await self.request(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 858, in _request
+    resp = await handler(req)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 812, in _connect_and_send_request
+    conn = await self._connector.connect(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 657, in connect
+    proto = await self._create_connection(req, traces, timeout)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1242, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1577, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-d.discord.gg:443 ssl:default [Name or service not known]
+[2026-12-25 19:18:17] [ERROR   ] discord.client: Attempting a reconnect in 51.02s
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1571, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1181, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1212, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/resolver.py", line 47, in resolve
+    infos = await self._loop.getaddrinfo(
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 863, in getaddrinfo
+    return await self.run_in_executor(
+  File "/usr/lib/python3.10/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/usr/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno -2] Name or service not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+  File "/usr/lib/python3.10/asyncio/tasks.py", line 445, in wait_for
+    return fut.result()
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 1249, in _ws_connect
+    resp = await self.request(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 858, in _request
+    resp = await handler(req)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 812, in _connect_and_send_request
+    conn = await self._connector.connect(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 657, in connect
+    proto = await self._create_connection(req, traces, timeout)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1242, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1577, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-d.discord.gg:443 ssl:default [Name or service not known]
+[2026-12-25 19:19:08] [ERROR   ] discord.client: Attempting a reconnect in 74.11s
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1571, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1181, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1212, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/resolver.py", line 47, in resolve
+    infos = await self._loop.getaddrinfo(
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 863, in getaddrinfo
+    return await self.run_in_executor(
+  File "/usr/lib/python3.10/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/usr/lib/python3.10/socket.py", line 955, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno -2] Name or service not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+  File "/usr/lib/python3.10/asyncio/tasks.py", line 445, in wait_for
+    return fut.result()
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 1249, in _ws_connect
+    resp = await self.request(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 858, in _request
+    resp = await handler(req)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 812, in _connect_and_send_request
+    conn = await self._connector.connect(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 657, in connect
+    proto = await self._create_connection(req, traces, timeout)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1242, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1577, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-d.discord.gg:443 ssl:default [Name or service not known]
+[2026-12-25 19:20:22] [ERROR   ] discord.client: Attempting a reconnect in 72.43s
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1316, in _wrap_create_connection
+    return await self._loop.create_connection(*args, **kwargs, sock=sock)
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 1103, in create_connection
+    transport, protocol = await self._create_connection_transport(
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 1133, in _create_connection_transport
+    await waiter
+  File "/usr/lib/python3.10/asyncio/sslproto.py", line 534, in data_received
+    ssldata, appdata = self._sslpipe.feed_ssldata(data)
+  File "/usr/lib/python3.10/asyncio/sslproto.py", line 188, in feed_ssldata
+    self._sslobj.do_handshake()
+  File "/usr/lib/python3.10/ssl.py", line 988, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gateway-us-east1-d.discord.gg'. (_ssl.c:1009)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+  File "/usr/lib/python3.10/asyncio/tasks.py", line 445, in wait_for
+    return fut.result()
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 1249, in _ws_connect
+    resp = await self.request(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 858, in _request
+    resp = await handler(req)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 812, in _connect_and_send_request
+    conn = await self._connector.connect(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 657, in connect
+    proto = await self._create_connection(req, traces, timeout)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1242, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1620, in _create_direct_connection
+    raise last_exc
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1589, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1318, in _wrap_create_connection
+    raise ClientConnectorCertificateError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorCertificateError: Cannot connect to host gateway-us-east1-d.discord.gg:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gateway-us-east1-d.discord.gg'. (_ssl.c:1009)")]
+[2026-12-25 19:21:35] [ERROR   ] discord.client: Attempting a reconnect in 504.22s
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1316, in _wrap_create_connection
+    return await self._loop.create_connection(*args, **kwargs, sock=sock)
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 1103, in create_connection
+    transport, protocol = await self._create_connection_transport(
+  File "/usr/lib/python3.10/asyncio/base_events.py", line 1133, in _create_connection_transport
+    await waiter
+  File "/usr/lib/python3.10/asyncio/sslproto.py", line 534, in data_received
+    ssldata, appdata = self._sslpipe.feed_ssldata(data)
+  File "/usr/lib/python3.10/asyncio/sslproto.py", line 188, in feed_ssldata
+    self._sslobj.do_handshake()
+  File "/usr/lib/python3.10/ssl.py", line 988, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gateway-us-east1-d.discord.gg'. (_ssl.c:1009)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+  File "/usr/lib/python3.10/asyncio/tasks.py", line 445, in wait_for
+    return fut.result()
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+  File "/home/kali/.local/lib/python3.10/site-packages/discord/http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 1249, in _ws_connect
+    resp = await self.request(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 858, in _request
+    resp = await handler(req)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/client.py", line 812, in _connect_and_send_request
+    conn = await self._connector.connect(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 657, in connect
+    proto = await self._create_connection(req, traces, timeout)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1242, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1620, in _create_direct_connection
+    raise last_exc
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1589, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+  File "/home/kali/.local/lib/python3.10/site-packages/aiohttp/connector.py", line 1318, in _wrap_create_connection
+    raise ClientConnectorCertificateError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorCertificateError: Cannot connect to host gateway-us-east1-d.discord.gg:443 ssl:True [SSLCertVerificationError: (1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gateway-us-east1-d.discord.gg'. (_ssl.c:1009)")]
+[2026-12-25 19:29:59] [INFO    ] discord.gateway: Shard ID None session has been invalidated.
+[2026-12-25 19:30:05] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: dc4e5d86d859363d4d0ac678872e8dc7).
+[2026-12-25 21:56:27] [WARNING ] discord.ext.commands.bot: Privileged message content intent is missing, commands may not work as expected.
+[2026-12-25 21:56:27] [INFO    ] discord.client: logging in using static token
+[2026-12-25 21:56:29] [INFO    ] discord.gateway: Shard ID None has connected to Gateway (Session ID: 84f79769bb2ddb7f28491c552a30e835).
+[2026-12-26 01:45:00] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 84f79769bb2ddb7f28491c552a30e835.
+[2026-12-26 02:40:58] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 84f79769bb2ddb7f28491c552a30e835.
+[2026-12-26 02:58:29] [INFO    ] discord.gateway: Shard ID None has successfully RESUMED session 84f79769bb2ddb7f28491c552a30e835.
